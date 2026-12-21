@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h2 align="center">Student Registration Form</h2>
+
+    <hr>
+
+    <form action="submit.html" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter valid email address" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <input type="radio" name="gender"> Other
+        <br><br>
+
+        <label>Course:</label>
+        <select required>
+            <option value="">-- Select Course --</option>
+            <option>B.Tech</option>
+            <option>BCA</option>
+            <option>BBA</option>
+            <option>MCA</option>
+        </select>
+        <br><br>
+
+        <label>Contact No:</label>
+        <input type="tel" placeholder="Enter phone number" required>
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+        <textarea rows="4" cols="30" placeholder="Enter your address"></textarea>
+        <br><br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Clear</button>
+
+    </form>
+
+    <hr>
+
+    <p align="center">© 2025 Student Registration Portal</p>
+
+</body>
+</html>

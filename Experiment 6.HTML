@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEasy</title>
+    <style>
+        body {
+            background-color: #f5f6fa;
+            font-family: Arial;
+        }
+        .container {
+            border: 1px solid black;
+            padding: 10px;
+            width: 95%;
+            margin: auto;
+        }
+        .header {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .product {
+            background-color: white;
+            width: 200px;
+            margin: 15px auto;
+            padding: 8px;
+            border: 1px solid #ddd;
+        }
+        .product img {
+            width: 100%;
+            height: 140px;
+            object-fit: contain;
+        }
+        .product h4 {
+            margin: 5px 0;
+        }
+        .description {
+            font-size: 11px;
+            color: gray;
+        }
+        .price {
+            color: green;
+            font-weight: bold;
+        }
+        .old-price {
+            color: gray;
+            text-decoration: line-through;
+            font-size: 12px;
+        }
+        button {
+            background-color: #0066cc;
+            color: white;
+            width: 100%;
+            padding: 7px;
+            border: none;
+            margin-top: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <div class="header">
+            ShopEasy
+        </div>
+
+        <div class="product">
+
+            <img src="tshirt.jpg" alt="Green T-Shirt">
+            <h4>Classic Cotton T-Shirt</h4>
+            <p class="description">
+                Soft, breathable cotton. Regular fit.
+                Available in multiple colors.</p>
+
+            <span class="price">₹799</span>
+            <span class="old-price">₹1,499</span>
+            <button>Add to Cart</button>
+        </div>
+    </div>
+</body>
+</html>
