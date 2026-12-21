@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Page</title>
+</head>
+<body>
+
+    <!-- Skip Link -->
+    <a href="#main-content">Skip to main content</a>
+    <br>
+
+    <!-- Navigation -->
+    <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#help">Help</a>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content">
+
+        <h1 id="home">Accessible Page</h1>
+
+        <img src="logo.png" alt="College Logo" width="150">
+
+        <form role="search" aria-label="Site search">
+
+            <label for="search">Search:</label>
+
+            <input type="search" id="search" name="q">
+
+            <button type="submit" aria-label="Submit search">
+                Search
+            </button>
+
+        </form>
+
+    </main>
+
+    <p id="help">Help section</p>
+
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nested and Responsive Tables</title>
+
+    <style>
+        .table-wrapper {
+            max-width: 100%;
+            overflow-x: auto;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+        }
+
+        .nested th, .nested td {
+            padding: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="table-wrapper">
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Day</th>
+                    <th>Lab Batches</th>
+                    <th>Faculty</th>
+                    <th>Room</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Friday</td>
+
+                    <td>
+                        <table class="nested">
+                            <tr>
+                                <th>Batch</th>
+                                <th>System</th>
+                            </tr>
+
+                            <tr>
+                                <td>A1</td>
+                                <td>PC 1-20</td>
+                            </tr>
+
+                            <tr>
+                                <td>A2</td>
+                                <td>PC 21-40</td>
+                            </tr>
+                        </table>
+                    </td>
+
+                    <td>Dr. Sharma</td>
+                    <td>Lab 2</td>
+                    <td>2-4 PM</td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+
+</body>
+</html>
